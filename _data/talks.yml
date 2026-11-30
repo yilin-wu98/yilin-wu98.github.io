@@ -2,6 +2,17 @@
 # Rendered on the homepage via _includes/talks.liquid, sorted by date (most recent first).
 # Each entry: date (YYYY-MM-DD), venue, title, and optional link/link_text.
 
+- date: 2026-11-20
+  venue: NYU General Robotics & AI Lab (GRAIL)
+  title: "Grounding Generalist Policies in a Partially-Observed World"
+
+- date: 2026-11-12
+  venue: CoRL 2026 "Oops, I Erred" Workshop
+  title: "Joint keynote with Andrea Bajcsy"
+  note: Keynote
+  link: https://workshop.oopsie-data.com/schedule.html
+  link_text: schedule
+
 - date: 2026-10-26
   venue: CMU Robotics Institute
   title: "Reconciling Adaptation and Generality in Robot Policies"
