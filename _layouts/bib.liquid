@@ -181,6 +181,15 @@
     <div class="periodical">
       {{ entry.note | strip }}
     </div>
+    <!-- Keyword bubbles (semicolon-separated `keywords` field) -->
+    {% if entry.keywords %}
+      <div class="pub-keywords">
+        {% assign pub_keywords = entry.keywords | split: ';' %}
+        {% for kw in pub_keywords %}
+          <span class="pub-keyword">{{ kw | strip }}</span>
+        {% endfor %}
+      </div>
+    {% endif %}
     <!-- Award -->
     <div class="award" style="font-weight: bold; color:var(--global-theme-color) ;">{{ entry.award }}</div>
     <!-- Links/Buttons -->

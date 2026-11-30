@@ -1,0 +1,64 @@
+<!-- Publications grouped by research topic. A paper can belong to several topics:
+     the space-separated keys in its `topic` field in _bibliography/papers.bib. -->
+<nav class="pub-topic-nav" aria-label="Publication topics">
+  <a class="topic-chip" href="#pub-foundation"><i class="fa-solid fa-wand-magic-sparkles"></i> Adaptation of Foundation Models</a>
+  <a class="topic-chip" href="#pub-alignment"><i class="fa-solid fa-scale-balanced"></i> Learning from Human Feedback (Alignment)</a>
+  <a class="topic-chip" href="#pub-hri"><i class="fa-solid fa-people-arrows"></i> Human-Robot Interaction</a>
+  <a class="topic-chip" href="#pub-contact"><i class="fa-solid fa-hand"></i> Contact-Rich Manipulation</a>
+  <a class="topic-chip" href="#pub-rl"><i class="fa-solid fa-arrows-rotate"></i> Reinforcement Learning</a>
+  <a class="topic-chip" href="#pub-dataset"><i class="fa-solid fa-database"></i> Datasets</a>
+</nav>
+<div class="pub-topic" id="pub-foundation">
+  <div class="pub-topic-header">
+    <h3><i class="fa-solid fa-wand-magic-sparkles"></i> Adaptation of Foundation Models</h3>
+    <p>Adapting VLAs, VLMs and world models at deployment: inference-time steering, memory, and uncertainty-aware adaptation.</p>
+  </div>
+  <div class="publications">
+    {% bibliography --group_by none --query @*[topic~=foundation]* %}
+  </div>
+</div>
+<div class="pub-topic" id="pub-alignment">
+  <div class="pub-topic-header">
+    <h3><i class="fa-solid fa-scale-balanced"></i> Learning from Human Feedback (Alignment)</h3>
+    <p>Learning rewards and aligning robot policies with human preferences from minimal feedback.</p>
+  </div>
+  <div class="publications">
+    {% bibliography --group_by none --query @*[topic~=alignment]* %}
+  </div>
+</div>
+<div class="pub-topic" id="pub-hri">
+  <div class="pub-topic-header">
+    <h3><i class="fa-solid fa-people-arrows"></i> Human-Robot Interaction</h3>
+    <p>Robot-assisted feeding, and deciding when to act, ask for help, or learn from a human.</p>
+  </div>
+  <div class="publications">
+    {% bibliography --group_by none --query @*[topic~=hri]* %}
+  </div>
+</div>
+<div class="pub-topic" id="pub-contact">
+  <div class="pub-topic-header">
+    <h3><i class="fa-solid fa-hand"></i> Contact-Rich Manipulation</h3>
+    <p>Tactile sensing, tool use, bimanual coordination, and deformable objects.</p>
+  </div>
+  <div class="publications">
+    {% bibliography --group_by none --query @*[topic~=contact]* %}
+  </div>
+</div>
+<div class="pub-topic" id="pub-rl">
+  <div class="pub-topic-header">
+    <h3><i class="fa-solid fa-arrows-rotate"></i> Reinforcement Learning</h3>
+    <p>Compositional RL, spatially-grounded motion primitives, and RL for deformable objects.</p>
+  </div>
+  <div class="publications">
+    {% bibliography --group_by none --query @*[topic~=rl]* %}
+  </div>
+</div>
+<div class="pub-topic" id="pub-dataset">
+  <div class="pub-topic-header">
+    <h3><i class="fa-solid fa-database"></i> Datasets</h3>
+    <p>Large-scale real-world robot manipulation datasets.</p>
+  </div>
+  <div class="publications">
+    {% bibliography --group_by none --query @*[topic~=dataset]* %}
+  </div>
+</div>

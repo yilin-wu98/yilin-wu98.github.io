@@ -358,6 +358,8 @@ filtered_bibtex_keywords:
     arxiv,
     award,
     award_name,
+    topic,
+    keywords,
     bibtex_show,
     blog,
     code,

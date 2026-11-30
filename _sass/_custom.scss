@@ -1,0 +1,333 @@
+// Home page sections, research-topic chips, and topic-grouped publications.
+// Colors come from the theme variables so light and dark mode both work.
+
+$section-radius: 14px;
+
+.home-section {
+  margin-top: 2.25rem;
+  padding: 1.5rem 1.75rem 1.25rem;
+  background: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: $section-radius;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.03);
+
+  @media (max-width: 576px) {
+    padding: 1.1rem 1rem 0.9rem;
+  }
+
+  // the inner .publications wrapper adds its own top margin; not needed here
+  .publications {
+    margin-top: 0;
+  }
+}
+
+.home-section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 0 0 1.1rem;
+  padding-bottom: 0.6rem;
+  position: relative;
+  border-bottom: 1px solid var(--global-divider-color);
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 3.5rem;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--global-theme-color);
+  }
+
+  i {
+    color: var(--global-theme-color);
+    font-size: 1.15rem;
+  }
+
+  a,
+  a:hover {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+// ── Research topic chips ──
+
+.research-topics {
+  display: flow-root; // sit beside the floated profile photo instead of underneath it
+  margin: 1.1rem 0 1.2rem;
+  padding: 0.9rem 1.1rem;
+  border-radius: 12px;
+  border: 1px solid var(--global-divider-color);
+  background: color-mix(in srgb, var(--global-theme-color) 6%, transparent);
+}
+
+.research-topics-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+
+  & + & {
+    margin-top: 0.6rem;
+  }
+}
+
+.research-topics-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--global-text-color-light);
+  min-width: 6.8rem;
+}
+
+.topic-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  line-height: 1.4;
+  color: var(--global-text-color);
+  background: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  transition:
+    border-color 0.15s ease,
+    color 0.15s ease,
+    background 0.15s ease;
+
+  i {
+    color: var(--global-theme-color);
+    font-size: 0.8rem;
+  }
+
+  &:hover {
+    color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+    text-decoration: none;
+  }
+}
+
+.topic-chip-primary {
+  font-weight: 600;
+  border-color: color-mix(in srgb, var(--global-theme-color) 35%, transparent);
+}
+
+// ── Publications: view toggle ──
+
+.pub-view-toggle {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 999px;
+  border: 1px solid var(--global-divider-color);
+  margin-bottom: 0.4rem;
+}
+
+.pub-view-btn {
+  border: 0;
+  background: transparent;
+  color: var(--global-text-color-light);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.3rem 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+
+  &.active {
+    background: var(--global-theme-color);
+    color: var(--global-hover-text-color);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 2px;
+  }
+}
+
+.pub-note {
+  font-size: 0.8rem;
+  color: var(--global-text-color-light);
+  margin: 0.2rem 0 0.8rem;
+}
+
+.pub-view-hidden {
+  display: none;
+}
+
+// ── Publications: topic groups ──
+
+.pub-topic-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1.4rem;
+}
+
+.pub-topic {
+  scroll-margin-top: 5rem; // clear the fixed navbar when jumping to a topic
+
+  & + & {
+    margin-top: 1.8rem;
+  }
+
+  .publications {
+    margin-top: 0.4rem;
+  }
+}
+
+.pub-topic-header {
+  padding: 0.55rem 0 0.55rem 0.9rem;
+  border-left: 3px solid var(--global-theme-color);
+  background: linear-gradient(90deg, color-mix(in srgb, var(--global-theme-color) 7%, transparent), transparent 70%);
+  border-radius: 0 8px 8px 0;
+
+  h3 {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 0;
+    color: var(--global-text-color);
+
+    i {
+      color: var(--global-theme-color);
+      font-size: 0.95rem;
+    }
+  }
+
+  p {
+    margin: 0.2rem 0 0;
+    font-size: 0.86rem;
+    color: var(--global-text-color-light);
+  }
+}
+
+// ── Keyword bubbles under each publication ──
+
+.pub-keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.35rem 0 0.15rem;
+}
+
+.pub-keyword {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--global-theme-color);
+  background: color-mix(in srgb, var(--global-theme-color) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--global-theme-color) 25%, transparent);
+}
+
+// ── Education page timeline ──
+
+.edu-timeline {
+  position: relative;
+  margin: 1rem 0 2rem;
+  padding-left: 2.6rem;
+
+  // vertical line connecting the markers
+  &::before {
+    content: "";
+    position: absolute;
+    left: 1.05rem;
+    top: 0.5rem;
+    bottom: 0.5rem;
+    width: 2px;
+    background: var(--global-divider-color);
+  }
+}
+
+.edu-item {
+  position: relative;
+
+  & + & {
+    margin-top: 1.25rem;
+  }
+}
+
+.edu-marker {
+  position: absolute;
+  left: -2.05rem;
+  top: 2rem;
+  width: 1.1rem;
+  height: 1.1rem;
+  border-radius: 50%;
+  background: var(--global-theme-color);
+  box-shadow: 0 0 0 4px var(--global-bg-color);
+}
+
+.edu-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.1rem;
+  padding: 1.1rem 1.4rem;
+  background: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: $section-radius;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.03);
+}
+
+.edu-logo {
+  flex: none;
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #fff; // seals stay legible in dark mode
+  padding: 2px;
+}
+
+.edu-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.edu-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.3rem 1rem;
+}
+
+.edu-school {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.edu-years {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--global-theme-color);
+  white-space: nowrap;
+}
+
+.edu-degree {
+  margin-top: 0.25rem;
+  font-size: 1rem;
+}
+
+.edu-meta {
+  margin-top: 0.3rem;
+  font-size: 0.88rem;
+  color: var(--global-text-color-light);
+
+  i {
+    width: 1rem;
+    color: var(--global-theme-color);
+    margin-right: 0.3rem;
+  }
+}

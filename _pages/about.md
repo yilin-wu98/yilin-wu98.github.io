@@ -27,6 +27,23 @@ For industry experiences, I have had great internships at Nvidia Seattle Robotic
 
 My research interest lies in helping generalist robot policies adapt to users and environments while preserving their broad capabilities and their ability for continual learning. I have been addressing this problem from several perspectives: using world models and VLMs for inference-time steering; using tactile information and learning to condition on memory to address partial observability; and uncertainty-driven, parameter-efficient policy finetuning to minimize the cost of human interaction during deployment.
 
+<div class="research-topics">
+  <div class="research-topics-row">
+    <span class="research-topics-label">Current focus</span>
+    <a class="topic-chip topic-chip-primary" href="#pub-foundation"><i class="fa-solid fa-wand-magic-sparkles"></i> Adaptation of foundation models (VLAs, VLMs, world models)</a>
+  </div>
+  <div class="research-topics-row">
+    <span class="research-topics-label">Also worked on</span>
+    <a class="topic-chip" href="#pub-alignment"><i class="fa-solid fa-scale-balanced"></i> Learning from human feedback</a>
+    <a class="topic-chip" href="#pub-hri"><i class="fa-solid fa-people-arrows"></i> Human-robot interaction</a>
+    <a class="topic-chip" href="#pub-contact"><i class="fa-solid fa-hand"></i> Contact-rich manipulation</a>
+    <a class="topic-chip" href="#pub-rl"><i class="fa-solid fa-arrows-rotate"></i> Reinforcement learning</a>
+    <a class="topic-chip" href="#pub-dataset"><i class="fa-solid fa-database"></i> Datasets</a>
+  </div>
+</div>
+
+Previously, I have also worked on reinforcement learning and human-robot interaction, including robot-assisted feeding and learning from human feedback.
+
 <button class="btn btn-sm btn-outline-primary bio-toggle" type="button" data-text-collapsed="Show more about my background" data-text-expanded="Show less">Show more about my background</button>
 
 <div class="bio-more bio-hidden" markdown="1">

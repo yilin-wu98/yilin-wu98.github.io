@@ -4,11 +4,13 @@
 @string{aps = {American Physical Society,}}
 
 @inproceedings{imprintwu2026,
+  keywords = {Long-horizon latent memory; Parameter-efficient finetuning},
+  topic = {foundation},
   title = {Memory Without Curation: Learning Multi-Stream Latent Memory for Robot Policies},
   author = {Wu, Yilin and Shah, Rutav and Huang, Shuaiyi and A. Sontakke, Sumedh and Bharadhwaj, Homanga and Bajcsy, Andrea and Simchowitz, Max and Shi, Guanya},
   booktitle = {arxiv},
   year = {2026},
-  abbr = {arxiv},
+  abbr = {arXiv},
   award = {Oral Presentation at CoRL 2026 Memory for Robot Foundation Models (RoboMem) Workshop},
   selected = {true},
   bibtex_show = {true},
@@ -19,6 +21,8 @@
 }
 
 @inproceedings{vitalwu2026,
+  keywords = {Tactile sensing; Policy steering},
+  topic = {foundation contact},
   title = {Inference-time Policy Steering via Vision and Touch},
   author = {Wu, Yilin and Si, Zilin and Temel, Zeynep and Kroemer, Oliver and Bajcsy, Andrea},
   booktitle={Proceedings of the 7th Conference on Robotic Learning (CoRL)},
@@ -34,11 +38,13 @@
 }
 
 @inproceedings{weaverwu2026,
+  keywords = {World models; Policy evaluation, improvement & steering},
+  topic = {foundation},
   title = {𝚆𝙴𝙰𝚅𝙴𝚁, Better, Faster, Longer: An Effective World Model for Robotic Manipulation},
   author = {Kumar Jain*, Arnav and Wu*, Yilin and Farebrother, Jesse and Swamy, Gokul and Bajcsy, Andrea},
   booktitle = {arxiv},
   year = {2026},
-  abbr = {arxiv},
+  abbr = {arXiv},
   award = {Oral Presentation at CoRL 2026 Continually Self-Improving Robots (CSIR) Workshop},
   selected = {true},
   bibtex_show = {true},
@@ -48,12 +54,14 @@
   abstract = {The potential impacts of world models (WMs, i.e., learned simulators) on robotics are far-reaching -- policy evaluation, policy improvement, and test-time planning -- all with limited real-world interaction. To unlock these downstream capabilities, a WM needs to jointly satisfy three desiderata: (i) fidelity (i.e., producing simulated trajectories that correlate with reality), (ii) consistency (i.e., producing simulated trajectories that are coherent over long horizons), and (iii) efficiency (i.e., producing simulated trajectories quickly). We propose 𝚆𝙴𝙰𝚅𝙴𝚁 (World Estimation Across Views for Embodied Reasoning): a WM architecture that simultaneously achieves all three desiderata, providing state-of-the-art results on robotic manipulation tasks. 𝚆𝙴𝙰𝚅𝙴𝚁 is a multi-view WM trained to predict future latents and reward values via a flow-matching loss. We distill the key design decisions across model architecture, memory, and prediction objectives required to unlock the kinds of long-horizon dynamic manipulation tasks that have confounded prior world modeling approaches. We apply 𝚆𝙴𝙰𝚅𝙴𝚁 in robotic hardware, demonstrating its effectiveness at policy evaluation (ρ=0.870 correlation with real-world success rate), policy improvement (real-world success rate improvement of 38% on top of the π0.5 robot foundation model), and test-time planning (real-world success rate improvement of 14% with a 5−10× speedup over prior WMs). 𝚆𝙴𝙰𝚅𝙴𝚁 also demonstrates better performance than prior WMs when evaluated on out-of-distribution scenarios. Code, models, and videos at: https://arnavkj1995.github.io/WEAVER/},
 }
 
-@inproceedings{tian2024rapl,
+@inproceedings{tian2026position,
+  keywords = {Reward models; Failure data},
+  topic = {alignment},
   title = {Position: Good Embodied Reward Models Need Bad Behavior Data},
   author = {Tian, Ran and Wu, Yilin and Bajcsy, Andrea},
   booktitle = {International Conference on Machine Learning (ICML)},
   year = {2026},
-  abbr = {icml},
+  abbr = {ICML},
   selected = {true},
   bibtex_show = {true},
   preview = {reward.png},
@@ -62,10 +70,12 @@
   abstract = {This position paper argues that to obtain reliable embodied reward models, the community must invest in “bad” robot data: failed, suboptimal, errorprone, and even hazardous behaviors. While reward models are central to any foundation model’s lifecycle, today’s embodied reward models are trained primarily on successful behaviors. We analyze three state-of-the-art embodied reward models and find that they systematically over-reward behaviors that real human evaluators would penalize, including unsafe interactions, poor execution, and shortcut strategies that only superficially satisfy tasks. We attribute these failures to a key data gap: the scarcity of negative embodied data which is costly to collect and often filtered out or withheld in existing robotics datasets. Furthermore, we show that even modest exposure to real bad behavior data can improve alignment with human preferences and reduce costly false positives. We therefore call on the embodied AI community to curate and release their bad robot data, build synthetic bad data generation engines, develop more decentralized physical evaluation systems, and design benchmarks for fine-grained embodied reward model evaluations.},
 }
 @inproceedings{yuan2026actasklearnuncertaintyaware,
+  keywords = {Uncertainty quantification; Residual learning; Human-in-the-loop},
+  topic = {foundation alignment hri},
 title={When to Act, Ask, or Learn: Uncertainty-Aware Policy Steering}, 
     author={Yuan*, Jessie and Wu*, Yilin and Bajcsy, Andrea},
 	booktitle= {Robotics: Science and Systems (RSS)},
-	abbr={rss},
+	abbr={RSS},
 	selected={true},
     bibtex_show = {true},
 	website={https://jessie-yuan.github.io/ups/},
@@ -77,6 +87,8 @@ title={When to Act, Ask, or Learn: Uncertainty-Aware Policy Steering},
 }
 
 @inproceedings{wu2025steering,
+  keywords = {Embodied reasoning; Policy steering},
+  topic = {foundation},
 title = {Do What You Say: Steering Vision-Language-Action Models via Runtime Reasoning-Action Alignment Verification},
 author = {Wu, Yilin and Li, Anqi and Hermans, Tucker and Ramos, Fabio and Bajcsy*, Andrea and P'erez-D'Arpino*, Claudia },
 booktitle = {2026 IEEE International Conference on Robotics and Automation (ICRA)},
@@ -93,6 +105,8 @@ award = {Outstanding Paper Award at CVPR 2026 2nd Multimodal Reasoning For Agent
 }
 
 @inproceedings{wu2024forewarn,
+  keywords = {Policy steering; World models; VLM verification},
+  topic = {foundation},
 title = {From Foresight to Forethought: VLM-In-the-Loop Policy Steering via Latent Alignment},
 author = {Wu, Yilin and Tian, Ran and Swamy, Gokul and Bajcsy, Andrea},
 booktitle = {Robotics: Science and Systems (RSS)},
@@ -108,11 +122,13 @@ abstract = {While generative robot policies have demonstrated significant potent
 award = {Outstanding Paper Award at ICLR 2025 World Model Workshop},
 }
 @inproceedings{tian2024rapl,
+  keywords = {Preference learning; Reward learning},
+  topic = {alignment},
   title = {Maximizing Alignment with Minimal Feedback: Efficiently Learning Rewards for Visuomotor Robot Policy Alignment},
   author = {Tian, Ran and Wu, Yilin and Xu, Chenfeng  and Tomizuka, Masayoshi and Malik, Jitendra and Bajcsy, Andrea},
   booktitle = {submission to  the International Journal of Robotics Research's (IJRR) special issue on Foundation Models and Neural-Symbolic AI for Robotics},
   year = {2024},
-  abbr = {arxiv},
+  abbr = {arXiv},
   selected = {true},
   bibtex_show = {true},
   preview = {rapl_2024.gif},
@@ -122,6 +138,8 @@ award = {Outstanding Paper Award at ICLR 2025 World Model Workshop},
 }
   
 @inproceedings{qitooluse2024,
+  keywords = {Tool use; Trajectory generation},
+  topic = {contact},
   title={Learning Generalizable Tool-use Skills through Trajectory Generation},    
   author={Qi*, Carl and Wu*, Yilin and Yu, Lifan and Liu, Haoyue and Jiang, Bowen and Lin**, Xingyu and Held**, David},   
   booktitle={IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},   
@@ -140,6 +158,8 @@ award = {Outstanding Paper Award at ICLR 2025 World Model Workshop},
 
 
 @inproceedings{jiang2024hacman++,
+  keywords = {Reinforcement learning; Contact-centric representations; Hierarchical policy learning},
+  topic = {rl contact},
   title={HACMan++: Spatially-Grounded Motion Primitives for Manipulation},
   author={Jiang*, Bowen and Wu*, Yilin and Zhou, Wenxuan and Paxton, Chris and Held, David},
   booktitle={Robotics: Science and Systems (RSS)},
@@ -157,6 +177,8 @@ award = {Outstanding Paper Award at ICLR 2025 World Model Workshop},
 
 
 @inproceedings{khazatsky2024droid,
+  keywords = {Large-scale dataset; In-the-wild data},
+  topic = {dataset},
     title   = {DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset},
     author = {Team, DROID Dataset},
     booktitle={Robotics: Science and Systems (RSS)},
@@ -172,6 +194,8 @@ award = {Outstanding Paper Award at ICLR 2025 World Model Workshop},
 }
 
 @inproceedings{open_x_embodiment_rt_x_2023,
+  keywords = {Cross-embodiment; Large-scale dataset},
+  topic = {dataset},
 title={Open {X-E}mbodiment: Robotic Learning Datasets and {RT-X} Models},
 author = {Open X-Embodiment Team},
 booktitle = {IEEE International Conference on Robotics and Automation (ICRA)},
@@ -186,6 +210,8 @@ video = {https://robotics-transformer-x.github.io/video/teaser_compressed.mp4},
 arxiv = {2310.08864},
 }
 @inproceedings{grannen2023stabilize,
+  keywords = {Bimanual manipulation; Coordination},
+  topic = {contact},
 	title={Stabilize to Act: Learning to Coordinate for Bimanual Manipulation},
 	author={Grannen, Jennifer and Wu, Yilin and Vu, Brandon and Sadigh, Dorsa},
 	booktitle={Proceedings of the 7th Conference on Robotic Learning (CoRL)},
@@ -202,6 +228,8 @@ arxiv = {2310.08864},
 }
 
 @inproceedings{10160467,
+  keywords = {Assistive feeding; Visual-haptic sensing},
+  topic = {hri},
   author={Shaikewitz*, Lorenzo and Wu*, Yilin and Belkhale*, Suneel and Grannen, Jennifer and Sundaresan, Priya and Sadigh, Dorsa},
   booktitle={2023 IEEE International Conference on Robotics and Automation (ICRA)}, 
   title={In-Mouth Robotic Bite Transfer with Visual and Haptic Sensing}, 
@@ -219,6 +247,8 @@ arxiv = {2310.08864},
 }
 
 @inproceedings{grannen2022learning,
+  keywords = {Assistive feeding; Bimanual manipulation},
+  topic = {hri contact},
   title={Learning Bimanual Scooping Policies for Food Acquisition},
    author={Grannen*, Jennifer and Wu*, Yilin and Belkhale, Suneel and Sadigh, Dorsa},
   booktitle={Proceedings of the 6th Conference on Robot Learning (CoRL)},
@@ -236,6 +266,8 @@ arxiv = {2310.08864},
 
 
 @inproceedings{li2021solving,
+  keywords = {Compositional RL; Subgoal decomposition for long-horizon manipulation},
+  topic = {rl},
     title={Solving Compositional Reinforcement Learning Problems via Task Reduction},
     author={Li, Yunfei and Wu, Yilin and Xu, Huazhe and Wang, Xiaolong and Wu, Yi},
     booktitle={International Conference on Learning Representations (ICLR)},
@@ -254,6 +286,8 @@ arxiv = {2310.08864},
 
 }
 @inproceedings{wu2020learning,
+  keywords = {Deformable objects; Reinforcement learning},
+  topic = {rl contact},
   title={Learning to Manipulate Deformable Objects without Demonstrations},
   author={Wu*, Yilin and Yan*, Wilson and Kurutach, Thanard and Pinto, Lerrel and Abbeel, Pieter},
   booktitle={Robotics: Science and Systems, (RSS)},

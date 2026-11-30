@@ -1,0 +1,44 @@
+<!-- Toggle between publications grouped by topic and the full list by year. -->
+<div class="pub-view-toggle" role="tablist" aria-label="Publication view">
+  <button type="button" class="pub-view-btn active" role="tab" aria-selected="true" data-view="topic">By topic</button>
+  <button type="button" class="pub-view-btn" role="tab" aria-selected="false" data-view="year">By year</button>
+</div>
+<p class="pub-note">* denotes equal contribution</p>
+
+<div class="pub-view" data-view="topic">
+  {% include pubs_by_topic.liquid %}
+</div>
+
+<div class="pub-view pub-view-hidden" data-view="year">
+  <div class="publications">
+    {% bibliography %}
+  </div>
+</div>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll(".pub-view-btn");
+    var views = document.querySelectorAll(".pub-view");
+    function show(view) {
+      buttons.forEach(function (b) {
+        var on = b.dataset.view === view;
+        b.classList.toggle("active", on);
+        b.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      views.forEach(function (v) {
+        v.classList.toggle("pub-view-hidden", v.dataset.view !== view);
+      });
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        show(b.dataset.view);
+      });
+    });
+    // Jumping to a topic anchor should always land in the topic view.
+    document.querySelectorAll('a[href^="#pub-"]').forEach(function (a) {
+      a.addEventListener("click", function () {
+        show("topic");
+      });
+    });
+  })();
+</script>
